@@ -1,0 +1,26 @@
+# Requirements.txt - Projeto de Análise Logística Loggi
+# Análise exploratória de dados de entregas no Distrito Federal
+# Gerado em: Fevereiro 2026
+
+# Manipulação e análise de dados
+pandas>=1.5.0,<3.0.0
+numpy>=1.23.0,<2.0.0
+
+# Visualização de dados
+matplotlib>=3.6.0,<4.0.0
+seaborn>=0.12.0,<1.0.0
+
+# Geocodificação
+geopy>=2.3.0,<3.0.0
+
+# Dados geoespaciais
+geopandas>=0.12.0,<1.0.0
+shapely>=2.0.0,<3.0.0
+
+# Dependências adicionais do geopandas
+pyproj>=3.4.0
+fiona>=1.9.0
+
+# Opcional: Jupyter (caso queira rodar em notebook)
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
